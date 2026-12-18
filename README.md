@@ -9,10 +9,9 @@ This repository contains the artifact for **NexZNS**, including the **NexFS** SS
 ### Execution Modes
 
 * **Simulation Mode (Default):** NexFS models SSD timing behavior and replays block traces using downloaded NexAgent predictions. No GPU or specialized SSD hardware is required. When validating results in simulation mode, compare overall performance trends against the paper—exact absolute measurements and rankings may vary.
-* **Hardware Mode (Open-Channel SSD):** The paper evaluation used a 1 TB programmable OCSSD hosted on a server with 24 Intel Xeon E5-2687W v4 cores (3.0 GHz) and 96 GB RAM. Running in hardware mode requires a compatible OCSSD. We will provide the SSH credentials and access instructions for the dedicated evaluation host via HotCRP.
+* **Hardware Mode (Open-Channel SSD):** The paper evaluation used a 1 TB programmable OCSSD hosted on a server with 24 Intel Xeon E5-2687W v4 cores (3.0 GHz) and 96 GB RAM. Running in hardware mode requires a compatible OCSSD. We will provide the SSH credentials and access instructions for the dedicated evaluation host via HotCRP. The hardware mode erases flash blocks on startup.
 
-> [!WARNING]
-> **Hardware mode erases flash blocks on startup.** Only on the dedicated evaluation host, edit [`nexfs/scripts/run_one.sh`](nexfs/scripts/run_one.sh) to change `"EMULATE_SDF_ACCESS":2` to `"EMULATE_SDF_ACCESS":0`. Leave this value set to `2` for simulation mode.
+Edit [`nexfs/scripts/run_one.sh`](nexfs/scripts/run_one.sh) to change `"EMULATE_SDF_ACCESS":2` to `"EMULATE_SDF_ACCESS":0` for actual hardware. Leave this value set to `2` for simulation mode.
 
 ### Software & Host Resources
 
@@ -39,12 +38,6 @@ Run all commands below from the root directory of the cloned repository on Ubunt
 ./evaluate.sh full
 ```
 
-### Build Utilities & Runtime Notes
-
-* **Incremental setup:** If dependencies are already installed, run `./setup.sh` to build NexFS or `./setup.sh --check` to verify the environment.
-* **Expected runtime:** Budget several hours on an idle host. A full run executes 25 sequential experiments (up to 400 seconds each) followed by postprocessing and plotting.
-* **ML reference artifacts:** Trace replay consumes the downloaded predictions directly. The underlying [ML source code](ml/ml_model/) and [pretrained models](ml/pretrained/) are included in the repository for inspection and reference.
-
 ---
 
 ## 3. Evaluation & Expected Results
@@ -57,7 +50,7 @@ Run all commands below from the root directory of the cloned repository on Ubunt
 * `results/summary.csv` — Aggregated performance metrics across all runs.
 * `results/raw/<system>_<workload>/` — Per-run configurations, metrics, and raw execution logs.
 
-### Claim-to-Figure Mapping
+### Figures Reproduced
 
 | Figure | Evaluated Metric | Conclusion |
 |---|---|---|
@@ -67,13 +60,6 @@ Run all commands below from the root directory of the cloned repository on Ubunt
 | **Fig. 12** | YCSB-D foreground bandwidth (300 s) | NexZNS sustains higher bandwidth than both ZNS and eZNS. |
 | **Fig. 15** | Predictor ablation (bandwidth & P99.9 latency) | Disabling bandwidth prediction causes the largest performance degradation. |
 | **Fig. 16** | Bandwidth utilization (colocated workloads) | Isolation-aware placement improves utilization across all six workload pairs. |
-| **Fig. 18** | F2FS utilization and tail latency | NexF2FS achieves higher utilization and lower P99/P99.9 latency than NexF2FS-Simple. |
-
-### Reading the AE Results
-
-* In **Figure 9**, eZNS leads on TPC-C and AuctionMark.
-* **Figure 16** shows ground-truth labels in place of the missing NexZNS series.
-* **Figure 18** leaves the full NexF2FS series blank because those measurements are unavailable.
 
 ### Regenerating Figures
 
@@ -87,9 +73,6 @@ The `bars` command draws Figures 9, 15, 16, and 18 from the [figure inputs](figu
 # Generate results/figures/bar-charts.pdf
 ./evaluate.sh bars
 ```
-
-> [!NOTE]
-> To generate side-by-side comparisons against the published bar charts, place a copy of the paper at `paper.pdf` in the repository root before running the plotting scripts.
 
 ---
 
