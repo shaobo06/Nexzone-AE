@@ -1,0 +1,398 @@
+{
+    "tail_lat999": {
+        "large_zone": {
+            "ycsb-a": 16155.010000009555,
+            "ycsb-b": 40057.740000001155,
+            "ycsb-d": 37677.0,
+            "tpcc": 37014.0,
+            "auctionmark": 31378.0
+        },
+        "ezns": {
+            "ycsb-a": 8235.884000000544,
+            "ycsb-b": 51910.55200000852,
+            "ycsb-d": 173092.7680002153,
+            "tpcc": 45836.958000000566,
+            "auctionmark": 27757.0
+        },
+        "biza": {
+            "ycsb-a": 15672.194000002928,
+            "ycsb-b": 40523.0,
+            "ycsb-d": 36795.4020000007,
+            "tpcc": 32301.0,
+            "auctionmark": 28113.0
+        },
+        "znsplus": {
+            "ycsb-a": 15498.35300000012,
+            "ycsb-b": 38728.973000003025,
+            "ycsb-d": 45485.112000001594,
+            "tpcc": 39377.0,
+            "auctionmark": 30468.443000001833
+        },
+        "prediction": {
+            "ycsb-a": 2295.0,
+            "ycsb-b": 15629.72000000067,
+            "ycsb-d": 19669.94200000167,
+            "tpcc": 25741.0,
+            "auctionmark": 23303.0
+        },
+        "ground_truth": {
+            "ycsb-a": 2170.3250000001863,
+            "ycsb-b": 15724.0,
+            "ycsb-d": 27854.226000001654,
+            "tpcc": 25779.0,
+            "auctionmark": 22978.732000000775
+        }
+    },
+    "tail_lat99": {
+        "large_zone": {
+            "ycsb-a": 2492.0,
+            "ycsb-b": 11389.479999999516,
+            "ycsb-d": 12302.129999999888,
+            "tpcc": 11687.0,
+            "auctionmark": 8608.0
+        },
+        "ezns": {
+            "ycsb-a": 824.0,
+            "ycsb-b": 4469.0,
+            "ycsb-d": 9409.0,
+            "tpcc": 10261.0,
+            "auctionmark": 8101.0
+        },
+        "biza": {
+            "ycsb-a": 2393.0,
+            "ycsb-b": 11558.0,
+            "ycsb-d": 12388.0,
+            "tpcc": 12306.0,
+            "auctionmark": 10320.0
+        },
+        "znsplus": {
+            "ycsb-a": 2405.0,
+            "ycsb-b": 10789.0,
+            "ycsb-d": 16110.0,
+            "tpcc": 13342.0,
+            "auctionmark": 8767.0
+        },
+        "prediction": {
+            "ycsb-a": 613.0,
+            "ycsb-b": 2792.0,
+            "ycsb-d": 4341.0,
+            "tpcc": 11329.0,
+            "auctionmark": 9509.0
+        },
+        "ground_truth": {
+            "ycsb-a": 811.0,
+            "ycsb-b": 2545.0,
+            "ycsb-d": 5129.0,
+            "tpcc": 10241.0,
+            "auctionmark": 8479.0
+        }
+    },
+    "tail_lat95": {
+        "large_zone": {
+            "ycsb-a": 1145.0,
+            "ycsb-b": 4498.0,
+            "ycsb-d": 5886.0,
+            "tpcc": 2107.0,
+            "auctionmark": 1259.0
+        },
+        "ezns": {
+            "ycsb-a": 578.0,
+            "ycsb-b": 903.0,
+            "ycsb-d": 1220.0,
+            "tpcc": 385.0,
+            "auctionmark": 369.0
+        },
+        "biza": {
+            "ycsb-a": 1028.0,
+            "ycsb-b": 4490.0,
+            "ycsb-d": 6069.0,
+            "tpcc": 2635.0,
+            "auctionmark": 1566.0
+        },
+        "znsplus": {
+            "ycsb-a": 1041.0,
+            "ycsb-b": 3247.0,
+            "ycsb-d": 5694.0,
+            "tpcc": 2756.0,
+            "auctionmark": 1372.0
+        },
+        "prediction": {
+            "ycsb-a": 361.0,
+            "ycsb-b": 1182.0,
+            "ycsb-d": 1394.0,
+            "tpcc": 2193.0,
+            "auctionmark": 1389.0
+        },
+        "ground_truth": {
+            "ycsb-a": 426.0,
+            "ycsb-b": 1251.0,
+            "ycsb-d": 3359.0,
+            "tpcc": 2587.0,
+            "auctionmark": 1428.0
+        }
+    },
+    "tail_lat90": {
+        "large_zone": {
+            "ycsb-a": 819.0,
+            "ycsb-b": 2513.0,
+            "ycsb-d": 3929.0,
+            "tpcc": 469.0,
+            "auctionmark": 310.0
+        },
+        "ezns": {
+            "ycsb-a": 361.0,
+            "ycsb-b": 652.0,
+            "ycsb-d": 842.0,
+            "tpcc": 103.0,
+            "auctionmark": 307.0
+        },
+        "biza": {
+            "ycsb-a": 882.0,
+            "ycsb-b": 2640.0,
+            "ycsb-d": 4128.0,
+            "tpcc": 659.0,
+            "auctionmark": 316.0
+        },
+        "znsplus": {
+            "ycsb-a": 911.0,
+            "ycsb-b": 1817.0,
+            "ycsb-d": 3125.0,
+            "tpcc": 457.0,
+            "auctionmark": 316.0
+        },
+        "prediction": {
+            "ycsb-a": 343.0,
+            "ycsb-b": 898.0,
+            "ycsb-d": 1138.0,
+            "tpcc": 542.0,
+            "auctionmark": 334.0
+        },
+        "ground_truth": {
+            "ycsb-a": 347.0,
+            "ycsb-b": 990.0,
+            "ycsb-d": 2687.0,
+            "tpcc": 641.0,
+            "auctionmark": 365.0
+        }
+    },
+    "bandwidth": {
+        "large_zone": {
+            "ycsb-a": 94.01923551351311,
+            "ycsb-b": 247.27916388619124,
+            "ycsb-d": 293.4318276586735,
+            "tpcc": 964.7994570417969,
+            "auctionmark": 939.9313528942572
+        },
+        "ezns": {
+            "ycsb-a": 158.70424667046413,
+            "ycsb-b": 417.5720376653996,
+            "ycsb-d": 337.0929514557768,
+            "tpcc": 873.6430448020919,
+            "auctionmark": 1230.2806356912433
+        },
+        "biza": {
+            "ycsb-a": 106.65547336500546,
+            "ycsb-b": 244.6885022178307,
+            "ycsb-d": 285.19011383775967,
+            "tpcc": 934.3552221028723,
+            "auctionmark": 1049.0424788432535
+        },
+        "znsplus": {
+            "ycsb-a": 106.51395303780295,
+            "ycsb-b": 320.92034008236726,
+            "ycsb-d": 315.5687026393219,
+            "tpcc": 792.8950490155017,
+            "auctionmark": 987.7434495188168
+        },
+        "prediction": {
+            "ycsb-a": 192.95965338378463,
+            "ycsb-b": 643.1640014108026,
+            "ycsb-d": 815.8500485845799,
+            "tpcc": 1115.8948150108777,
+            "auctionmark": 1289.271696394083
+        },
+        "ground_truth": {
+            "ycsb-a": 183.27088391976858,
+            "ycsb-b": 620.5884498413542,
+            "ycsb-d": 431.1881194582563,
+            "tpcc": 857.4301025316026,
+            "auctionmark": 1235.4524779267774
+        }
+    },
+    "channel": {
+        "large_zone": {
+            "ycsb-a": 8.596666178262122,
+            "ycsb-b": 25.745144267293753,
+            "ycsb-d": 30.72754372104576,
+            "tpcc": 24.217139828633616,
+            "auctionmark": 25.82481100288383
+        },
+        "ezns": {
+            "ycsb-a": 15.89606373975434,
+            "ycsb-b": 52.22395874868258,
+            "ycsb-d": 49.95828227364447,
+            "tpcc": 36.968942524968575,
+            "auctionmark": 36.11251930694508
+        },
+        "biza": {
+            "ycsb-a": 9.853991273130777,
+            "ycsb-b": 25.193084962074412,
+            "ycsb-d": 29.63980337132517,
+            "tpcc": 23.571389821402384,
+            "auctionmark": 24.849664893568736
+        },
+        "znsplus": {
+            "ycsb-a": 10.026916468002106,
+            "ycsb-b": 31.18715533631725,
+            "ycsb-d": 31.772321306502647,
+            "tpcc": 19.9900589075402,
+            "auctionmark": 25.418162403077964
+        },
+        "prediction": {
+            "ycsb-a": 17.093837778306927,
+            "ycsb-b": 70.26665690373422,
+            "ycsb-d": 83.88479085394583,
+            "tpcc": 30.169115109448096,
+            "auctionmark": 32.132696440543576
+        },
+        "ground_truth": {
+            "ycsb-a": 17.24193954216541,
+            "ycsb-b": 62.52001640837415,
+            "ycsb-d": 46.13033494686651,
+            "tpcc": 30.69589662598432,
+            "auctionmark": 31.256368115105825
+        }
+    },
+    "gc": {
+        "large_zone": {
+            "ycsb-a": 1168095,
+            "ycsb-b": 1830252,
+            "ycsb-d": 2483003,
+            "tpcc": 1878600,
+            "auctionmark": 1870273
+        },
+        "ezns": {
+            "ycsb-a": 2475171,
+            "ycsb-b": 2883904,
+            "ycsb-d": 5963005,
+            "tpcc": 4967651,
+            "auctionmark": 3024368
+        },
+        "biza": {
+            "ycsb-a": 1109895,
+            "ycsb-b": 1344219,
+            "ycsb-d": 2170805,
+            "tpcc": 1856389,
+            "auctionmark": 1573398
+        },
+        "znsplus": {
+            "ycsb-a": 1242563,
+            "ycsb-b": 1866160,
+            "ycsb-d": 2491527,
+            "tpcc": 1893281,
+            "auctionmark": 1734041
+        },
+        "prediction": {
+            "ycsb-a": 1052830,
+            "ycsb-b": 1137901,
+            "ycsb-d": 2083577,
+            "tpcc": 1677230,
+            "auctionmark": 791606
+        },
+        "ground_truth": {
+            "ycsb-a": 1048506,
+            "ycsb-b": 885717,
+            "ycsb-d": 2079684,
+            "tpcc": 1420365,
+            "auctionmark": 705551
+        }
+    },
+    "gc_blocks": {
+        "large_zone": {
+            "ycsb-a": 2978,
+            "ycsb-b": 5457,
+            "ycsb-d": 7621,
+            "tpcc": 12012,
+            "auctionmark": 8161
+        },
+        "ezns": {
+            "ycsb-a": 6306,
+            "ycsb-b": 5398,
+            "ycsb-d": 16043,
+            "tpcc": 16429,
+            "auctionmark": 12798
+        },
+        "biza": {
+            "ycsb-a": 4696,
+            "ycsb-b": 4281,
+            "ycsb-d": 6671,
+            "tpcc": 9891,
+            "auctionmark": 7385
+        },
+        "znsplus": {
+            "ycsb-a": 573,
+            "ycsb-b": 1877,
+            "ycsb-d": 3550,
+            "tpcc": 8296,
+            "auctionmark": 5733
+        },
+        "prediction": {
+            "ycsb-a": 7143,
+            "ycsb-b": 3544,
+            "ycsb-d": 10643,
+            "tpcc": 6539,
+            "auctionmark": 5571
+        },
+        "ground_truth": {
+            "ycsb-a": 8990,
+            "ycsb-b": 1817,
+            "ycsb-d": 12535,
+            "tpcc": 11390,
+            "auctionmark": 9252
+        }
+    },
+    "gc_time": {
+        "large_zone": {
+            "ycsb-a": 225.2546,
+            "ycsb-b": 476.161105,
+            "ycsb-d": 715.225165,
+            "tpcc": 701.4632799999998,
+            "auctionmark": 361.65584300000006
+        },
+        "ezns": {
+            "ycsb-a": 114.04241100000002,
+            "ycsb-b": 99.06905800000003,
+            "ycsb-d": 274.20015299999994,
+            "tpcc": 169.29729099999997,
+            "auctionmark": 96.243744
+        },
+        "biza": {
+            "ycsb-a": 156.24665200000004,
+            "ycsb-b": 363.848752,
+            "ycsb-d": 620.9159750000001,
+            "tpcc": 482.671527,
+            "auctionmark": 350.8624309999999
+        },
+        "znsplus": {
+            "ycsb-a": 84.31678600000001,
+            "ycsb-b": 225.571112,
+            "ycsb-d": 660.6847809999999,
+            "tpcc": 683.668824,
+            "auctionmark": 316.420616
+        },
+        "prediction": {
+            "ycsb-a": 27.876433,
+            "ycsb-b": 22.678074,
+            "ycsb-d": 122.31647999999994,
+            "tpcc": 296.4208580000001,
+            "auctionmark": 99.15068200000002
+        },
+        "ground_truth": {
+            "ycsb-a": 62.161862000000035,
+            "ycsb-b": 14.072538999999999,
+            "ycsb-d": 562.098068,
+            "tpcc": 340.26447199999996,
+            "auctionmark": 100.46386999999999
+        }
+    }
+}

@@ -1,0 +1,44 @@
+# Local configuration, tools and reference documents
+/.*/
+!/.github/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.swp
+*~
+/*.pdf
+/*.bundle
+
+# Downloaded data and local copies, including symlinks
+/.download
+/.local-data
+/nexzns-data*.zip
+/traces
+/ml/data
+/ml/predictions
+/ml/traces
+/ml/replay_data
+/ml/results/*.npy
+
+# Build and Python caches
+/.venv
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.o
+/nexfs/main
+
+# Replay logs, statistics and rendered figures
+*.log
+/nexfs/results
+/results/**
+!/results/raw/
+!/results/figures/
+!/results/raw/.gitkeep
+!/results/figures/.gitkeep
+/figures/*/plot/
+/figures/*/*.pdf
+/figures/cdf_pack/*.dat
+/figures/collocation/lc_latencies.npz
+/figures/workload_drift/raw_data

@@ -1,0 +1,62 @@
+{
+    "tail_lat999": {
+        "prediction": {
+            "ycsb-b": 19945.0,
+            "ycsb-a": 5431.0,
+            "auctionmark": 9140.563000000082
+        },
+        "large_zone": {
+            "ycsb-b": 25345.0,
+            "ycsb-a": 7332.0,
+            "auctionmark": 11944.502000000793
+        }
+    },
+    "tail_lat99": {
+        "prediction": {
+            "ycsb-b": 6090.0,
+            "ycsb-a": 2653,
+            "auctionmark": 5801.0
+        },
+        "large_zone": {
+            "ycsb-b": 9107.0,
+            "ycsb-a": 3153.0,
+            "auctionmark": 7627.339999999851
+        }
+    },
+    "channel": {
+        "prediction": {
+            "ycsb-b": 60.02863918106199,
+            "ycsb-a": 28.8922014421173,
+            "auctionmark": 41.80587493512967
+        },
+        "large_zone": {
+            "ycsb-b": 46.02863918106199,
+            "ycsb-a": 20.668788216404,
+            "auctionmark": 33.98576370118369
+        }
+    },
+    "gc": {
+        "prediction": {
+            "ycsb-d": 0,
+            "ycsb-a": 0,
+            "auctionmark": 0
+        },
+        "large_zone": {
+            "ycsb-d": 0,
+            "ycsb-a": 0,
+            "auctionmark": 0
+        }
+    },
+    "gc_time": {
+        "prediction": {
+            "ycsb-d": 0,
+            "ycsb-a": 0,
+            "auctionmark": 0
+        },
+        "large_zone": {
+            "ycsb-d": 0,
+            "ycsb-a": 0,
+            "auctionmark": 0
+        }
+    }
+}

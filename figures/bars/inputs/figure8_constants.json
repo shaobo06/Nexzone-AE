@@ -1,0 +1,14 @@
+{
+  "blk": {
+    "bandwidth": 72.5,
+    "isolation_level": 63,
+    "overwrite_ratio": 78,
+    "filesize": 72.8
+  },
+  "sys": {
+    "bandwidth": 93.5,
+    "isolation_level": 85,
+    "overwrite_ratio": 91.1,
+    "filesize": 93.9
+  }
+}
